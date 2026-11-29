@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0e0c">
+  <meta name="description" content="استوديو إتقان الفيديو لتحسين الفيديوهات ومعالجة الدقة والإطارات والألوان.">
+  <title>استوديو إتقان الفيديو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#0b0e0c;--panel:#141a16;--panel2:#101511;--line:#26332a;--green:#52df86;--muted:#9aa99f;--white:#edf5ef}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#193322 0,transparent 48%),var(--bg);color:var(--white);font-family:Cairo,system-ui,sans-serif;min-height:100vh}
+    .wrap{width:min(920px,100%);margin:auto;padding:26px 16px 56px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:11px}.logo{width:44px;height:44px;border-radius:14px;background:#173c27;border:1px solid #2d7548;display:grid;place-items:center;color:var(--green);font-size:22px}.brand strong{display:block;font-size:17px}.brand small{color:var(--muted);font-size:11px}.tag{border:1px solid var(--line);border-radius:30px;padding:6px 11px;color:#b8c7bd;font-size:11px}
+    .hero{text-align:center;margin:25px auto 28px;max-width:620px}.eyebrow{color:var(--green);font-size:12px;font-weight:700;letter-spacing:.4px}.hero h1{font-size:clamp(25px,6vw,39px);line-height:1.4;margin:9px 0}.hero p{color:var(--muted);font-size:14px;line-height:1.9;margin:0}
+    .card{background:linear-gradient(145deg,#151d17,#101511);border:1px solid var(--line);border-radius:20px;padding:19px;margin:14px 0;box-shadow:0 12px 36px #0003}.section-title{font-size:15px;font-weight:800;margin:0 0 13px}.drop{display:block;border:1.5px dashed #42664e;border-radius:16px;padding:25px 14px;text-align:center;background:#101a13;cursor:pointer;transition:.2s}.drop:active{transform:scale(.99)}.upload-icon{font-size:30px;color:var(--green)}.drop b{display:block;margin:5px 0}.drop span{font-size:12px;color:var(--muted)}input[type=file]{display:none}.filename{margin-top:10px;color:var(--green);font-size:12px;overflow-wrap:anywhere}
+    .options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.option{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);background:#101511;border-radius:13px;padding:13px;min-height:83px}.option input{accent-color:var(--green);width:18px;height:18px;margin-top:4px;flex:none}.option b{font-size:13px;display:block}.option small{color:var(--muted);font-size:11px;line-height:1.6;display:block;margin-top:3px}
+    .note{font-size:11px;line-height:1.8;color:#a9b8ae;background:#101712;border:1px solid #26372b;border-radius:12px;padding:12px;margin-top:13px}.btn{width:100%;border:0;border-radius:13px;background:var(--green);color:#062010;font:800 15px Cairo;padding:13px 16px;margin-top:15px;cursor:pointer}.btn:disabled{opacity:.45;cursor:not-allowed}.status{display:none;margin-top:15px}.status.show{display:block}.statusline{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:#c7d4cb}.bar{height:9px;border-radius:20px;background:#253128;overflow:hidden;margin:10px 0}.bar>i{display:block;width:0;height:100%;background:linear-gradient(90deg,#2cae60,var(--green));transition:width .35s}.message{font-size:12px;color:var(--muted);line-height:1.8}.error{color:#ff9c9c}.result{display:none;margin-top:15px}.result.show{display:block}.result a{display:block;text-align:center;background:#173c27;border:1px solid #2d7548;color:#a7f2bd;text-decoration:none;border-radius:12px;padding:12px;font-weight:800}.footer{text-align:center;color:#718078;font-size:11px;line-height:1.8;margin-top:25px}
+    @media(max-width:520px){.wrap{padding:18px 13px 38px}.card{padding:15px}.options{grid-template-columns:1fr}.hero{margin-top:18px}.tag{font-size:10px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div class="brand"><div class="logo">✦</div><div><strong>إتقان الفيديو</strong><small>استوديو تحسين الفيديو</small></div></div>
+      <span class="tag">نسخة تجريبية مجانية</span>
+    </header>
+    <section class="hero">
+      <div class="eyebrow">VIDEO ENHANCEMENT STUDIO</div>
+      <h1>امنح فيديوهاتك وضوحاً أفضل</h1>
+      <p>ارفع الفيديو، اختر التحسينات المناسبة، ثم اترك محرك المعالجة يجهّز النسخة الجديدة.</p>
+    </section>
+    <section class="card">
+      <h2 class="section-title">١. اختر الفيديو</h2>
+      <label class="drop" for="video">
+        <div class="upload-icon">⇧</div><b>اضغط لاختيار فيديو من جهازك</b>
+        <span>MP4 أو MOV أو WEBM · حتى 80MB · مدة لا تتجاوز 60 ثانية</span>
+        <div class="filename" id="filename"></div>
+      </label>
+      <input id="video" type="file" accept="video/mp4,video/quicktime,video/webm,.mp4,.mov,.webm,.m4v">
+    </section>
+    <section class="card">
+      <h2 class="section-title">٢. اختر التحسينات</h2>
+      <div class="options">
+        <label class="option"><input type="checkbox" id="upscale" checked><span><b>مضاعفة الدقة 2×</b><small>تكبير Lanczos مع الحفاظ على الأبعاد النسبية.</small></span></label>
+        <label class="option"><input type="checkbox" id="smooth"><span><b>تنعيم الحركة 2×</b><small>إنشاء إطارات وسيطة عند دعم معدل الإطارات.</small></span></label>
+        <label class="option"><input type="checkbox" id="color" checked><span><b>تحسين الألوان والتفاصيل</b><small>ضبط لطيف للتباين والتشبع والحدة.</small></span></label>
+        <label class="option"><input type="checkbox" id="denoise"><span><b>تقليل التشويش</b><small>تخفيف الضوضاء البصرية في الفيديو.</small></span></label>
+      </div>
+      <div class="note">ملاحظة: تكبير الدقة لا يستعيد تفاصيل غير موجودة في المصدر. معالجة الفيديو تتم على الخادم وقد تستغرق وقتاً، خصوصاً عند تفعيل تنعيم الحركة.</div>
+      <button class="btn" id="start">ابدأ تحسين الفيديو</button>
+      <div class="status" id="status">
+        <div class="statusline"><span id="statusText">جارٍ تجهيز الفيديو...</span><b id="percent">0%</b></div>
+        <div class="bar"><i id="bar"></i></div>
+        <div class="message" id="detail">لا تغلق الصفحة أثناء المعالجة.</div>
+      </div>
+      <div class="result" id="result"><a id="download" href="#" download>تنزيل الفيديو المحسّن</a></div>
+    </section>
+    <p class="footer">تتم معالجة الملفات مؤقتاً على الخادم، ثم تُحذف تلقائياً بعد فترة قصيرة. لا ترفع فيديوهات خاصة أو حساسة إلى خدمة لا تملكها.</p>
+  </main>
+<script>
+const $ = id => document.getElementById(id);
+let selectedFile = null;
+$("video").addEventListener("change", e => {
+  selectedFile = e.target.files[0] || null;
+  $("filename").textContent = selectedFile ? selectedFile.name : "";
+  $("result").classList.remove("show");
+});
+function showError(message) {
+  $("status").classList.add("show");
+  $("statusText").textContent = "تعذرت المعالجة";
+  $("detail").textContent = message;
+  $("detail").className = "message error";
+  $("start").disabled = false;
+}
+$("start").addEventListener("click", async () => {
+  if (!selectedFile) return showError("اختر ملف فيديو أولاً.");
+  if (selectedFile.size > 80 * 1024 * 1024) return showError("حجم الفيديو أكبر من 80 ميغابايت.");
+  const options = ["upscale","smooth","color","denoise"];
+  if (!options.some(id => $(id).checked)) return showError("فعّل خيار تحسين واحداً على الأقل.");
+  $("start").disabled = true;
+  $("result").classList.remove("show");
+  $("status").classList.add("show");
+  $("statusText").textContent = "جارٍ رفع الفيديو وبدء المعالجة";
+  $("detail").textContent = "قد يستغرق ذلك عدة دقائق حسب طول الفيديو والخيارات.";
+  $("detail").className = "message";
+  $("percent").textContent = "0%"; $("bar").style.width = "0%";
+  try {
+    const form = new FormData();
+    form.append("video", selectedFile);
+    options.forEach(id => form.append(id, $(id).checked ? "true" : "false"));
+    const response = await fetch("/api/process", { method: "POST", body: form });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || "فشل رفع الفيديو.");
+    const id = data.id;
+    let finished = false;
+    while (!finished) {
+      await new Promise(r => setTimeout(r, 1800));
+      const statusResponse = await fetch(`/api/jobs/${id}`);
+      const state = await statusResponse.json();
+      if (!statusResponse.ok) throw new Error(state.error || "تعذر العثور على مهمة المعالجة.");
+      $("percent").textContent = `${state.progress || 0}%`;
+      $("bar").style.width = `${state.progress || 0}%`;
+      $("statusText").textContent = state.status === "done" ? "اكتملت المعالجة" : "جارٍ تحسين الفيديو...";
+      if (state.status === "error") throw new Error(state.error || "حدث خطأ أثناء المعالجة.");
+      if (state.status === "done") {
+        finished = true;
+        $("download").href = `/api/jobs/${id}/download`;
+        $("result").classList.add("show");
+        $("detail").textContent = "أصبح الفيديو جاهزاً. نزّله إلى جهازك.";
+      }
+    }
+  } catch (err) {
+    showError(err.message || "حدث خطأ في الاتصال بالخادم.");
+  } finally {
+    $("start").disabled = false;
+  }
+});
+</script>
+</body>
+</html>

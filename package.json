@@ -1,0 +1,18 @@
+{
+  "name": "itqan-video-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arabic mobile-friendly video enhancement website powered by FFmpeg",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0"
+  }
+}
